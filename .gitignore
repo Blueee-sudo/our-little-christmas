@@ -1,0 +1,25 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+.claude/
+test-results/
+
+# 私人内容：照片、处理后的照片、背面文字、音乐
+public/photos/*
+!public/photos/.gitkeep
+public/prepared/*
+!public/prepared/.gitkeep
+public/audio/*
+!public/audio/.gitkeep
+!public/audio/README.md
+src/data/photo-overrides.private.json
+private-originals/
+照片背面文字.txt
+照片备份/
+分享/
+
+# 手势模型，用 npm run setup:gestures 获取
+public/mediapipe/
